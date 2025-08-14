@@ -1,0 +1,20 @@
+# Go build and dependency files
+/go-logger/src/go.sum
+/go-logger/src/go.mod
+/go-logger/src/go-logger
+
+# Docker volumes and data
+/dynamodb-data/
+
+# Editor and OS files
+*.swp
+*.swo
+*.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Node modules (if any)
+node_modules/
